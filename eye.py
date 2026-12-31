@@ -5,7 +5,7 @@ import numpy as np
 import sys
 
 # Settings
-VIDEO_PATH = "eye.mp4"
+VIDEO_PATH = "pk.mp4"
 COLS = 140
 ASCII_CHARS = " .:-=+*#%@"
 
